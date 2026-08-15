@@ -1,0 +1,188 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIK Cleaning Services | Clean Spaces. Better Places.</title>
+  <meta name="description" content="Premium home and business cleaning across Dubai, Sharjah and Ajman.">
+  <meta property="og:title" content="MIK Cleaning Services">
+  <meta property="og:description" content="Clean Spaces. Better Places.">
+  <meta property="og:image" content="og.png">
+  <meta name="theme-color" content="#061936">
+  <style>
+:root { --navy:#061936; --navy-2:#0b2b59; --blue:#137bff; --yellow:#ffd43b; --ink:#10213b; --muted:#66758a; --soft:#f3f7fb; --white:#fff; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:#fff; color:var(--ink); font-family:var(--font-geist), Arial, sans-serif; }
+a { color:inherit; text-decoration:none; }
+img { display:block; max-width:100%; }
+.container { width:min(1160px, calc(100% - 40px)); margin-inline:auto; }
+.nav-wrap { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.93); border-bottom:1px solid rgba(10,40,78,.08); backdrop-filter:blur(16px); }
+.nav { height:78px; display:flex; align-items:center; justify-content:space-between; }
+.brand { display:flex; align-items:center; gap:11px; }
+.brand-mark { font-size:27px; line-height:1; font-weight:900; letter-spacing:-2px; color:var(--navy); }
+.brand-name { padding-left:10px; border-left:3px solid var(--yellow); color:var(--navy); font-size:10px; line-height:1.05; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.nav-links { display:flex; gap:34px; color:#35465d; font-size:14px; font-weight:650; }
+.nav-links a:hover { color:var(--blue); }
+.nav-cta { background:var(--navy); color:white; padding:13px 20px; border-radius:999px; font-size:13px; font-weight:750; }
+.hero { position:relative; overflow:hidden; padding:82px 0 72px; background:linear-gradient(135deg,#f7fbff 0%,#fff 55%,#edf6ff 100%); }
+.hero::after { content:""; position:absolute; width:320px; height:320px; right:-100px; top:-120px; border:64px solid rgba(19,123,255,.05); border-radius:50%; }
+.hero-glow { position:absolute; width:500px; height:500px; left:-300px; bottom:-300px; border-radius:50%; background:var(--yellow); filter:blur(80px); opacity:.13; }
+.hero-grid { position:relative; z-index:1; display:grid; grid-template-columns:.88fr 1.12fr; gap:62px; align-items:center; }
+.eyebrow,.kicker { color:var(--blue); font-size:12px; font-weight:850; letter-spacing:.14em; text-transform:uppercase; }
+.eyebrow { display:flex; align-items:center; gap:10px; }
+.eyebrow span { width:28px; height:3px; background:var(--yellow); }
+h1 { margin:22px 0 24px; color:var(--navy); font-size:clamp(54px,6vw,84px); line-height:.92; letter-spacing:-.065em; }
+h1 em { color:var(--blue); font-style:normal; }
+.hero-lede { max-width:540px; color:var(--muted); font-size:18px; line-height:1.7; }
+.hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
+.button { min-height:52px; padding:0 22px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; gap:16px; font-size:14px; font-weight:800; transition:transform .2s, box-shadow .2s; }
+.button:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(6,25,54,.14); }
+.button.primary { background:var(--blue); color:#fff; }
+.button.secondary { border:1px solid #c8d4e2; background:white; color:var(--navy); }
+.button.dark { background:var(--navy); color:white; white-space:nowrap; }
+.trust-row { display:flex; gap:18px; margin-top:34px; flex-wrap:wrap; color:#536278; font-size:12px; font-weight:650; }
+.trust-row b { color:var(--blue); margin-right:5px; }
+.hero-visual { position:relative; min-width:0; }
+.hero-visual::before { content:""; position:absolute; inset:18px -16px -18px 22px; background:var(--yellow); border-radius:26px; transform:rotate(2deg); }
+.hero-visual img { position:relative; width:100%; min-height:500px; object-fit:cover; object-position:61% center; border-radius:24px; box-shadow:0 30px 70px rgba(6,25,54,.18); }
+.availability-card { position:absolute; left:-30px; bottom:28px; display:flex; align-items:center; gap:12px; padding:16px 19px; background:white; border-radius:12px; box-shadow:0 16px 40px rgba(6,25,54,.16); }
+.availability-card b,.availability-card small { display:block; }
+.availability-card b { color:var(--navy); font-size:13px; }
+.availability-card small { margin-top:3px; color:var(--muted); font-size:10px; }
+.status-dot { width:10px; height:10px; border-radius:50%; background:#24c873; box-shadow:0 0 0 5px rgba(36,200,115,.14); }
+.proof-strip { background:var(--navy); color:white; }
+.proof-grid { display:grid; grid-template-columns:repeat(3,1fr); }
+.proof-grid div { padding:27px 34px; display:flex; align-items:baseline; gap:10px; border-right:1px solid rgba(255,255,255,.12); }
+.proof-grid div:last-child { border:0; }
+.proof-grid b { color:var(--yellow); font-size:14px; }
+.proof-grid span { color:#b9c7d9; font-size:12px; }
+.section { padding:112px 0; }
+.split-heading { display:grid; grid-template-columns:1.15fr .85fr; gap:70px; align-items:end; margin-bottom:48px; }
+.section-heading h2,.feature-copy h2,.areas h2,.final-cta h2 { margin:13px 0 0; color:var(--navy); font-size:clamp(38px,4vw,58px); line-height:1.02; letter-spacing:-.045em; }
+.section-heading > p { color:var(--muted); font-size:16px; line-height:1.7; max-width:440px; }
+.service-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.service-card { min-height:310px; padding:27px; display:flex; flex-direction:column; border:1px solid #dfe8f1; border-radius:14px; background:white; transition:.25s; }
+.service-card:hover { transform:translateY(-6px); border-color:#a7cdfd; box-shadow:0 18px 45px rgba(17,62,110,.1); }
+.service-top { display:flex; justify-content:space-between; align-items:start; }
+.service-top small { color:#a7b2c1; font-weight:800; }
+.service-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:11px; background:#eaf4ff; color:var(--blue); font-size:24px; font-weight:800; }
+.service-card h3,.benefit-card h3 { margin:30px 0 12px; color:var(--navy); font-size:20px; letter-spacing:-.02em; }
+.service-card p,.benefit-card p { margin:0; color:var(--muted); font-size:14px; line-height:1.65; }
+.service-card a { margin-top:auto; padding-top:24px; color:var(--blue); font-size:12px; font-weight:800; display:flex; justify-content:space-between; }
+.feature { padding-top:32px; }
+.feature-grid { min-height:600px; display:grid; grid-template-columns:1.12fr .88fr; overflow:hidden; border-radius:24px; background:var(--navy); }
+.feature-image { position:relative; min-height:520px; overflow:hidden; }
+.feature-image img { width:100%; height:100%; object-fit:cover; object-position:69% center; }
+.image-label { position:absolute; left:28px; bottom:26px; padding:11px 14px; background:var(--yellow); color:var(--navy); font-weight:850; font-size:12px; transform:rotate(-2deg); }
+.feature-copy { padding:70px 58px; display:flex; flex-direction:column; justify-content:center; }
+.kicker.light { color:#65aaff; }
+.feature-copy h2,.areas h2 { color:white; }
+.feature-copy > p { color:#b9c7d9; font-size:16px; line-height:1.75; }
+.mini-stats { display:grid; grid-template-columns:repeat(3,1fr); margin-top:34px; border-top:1px solid rgba(255,255,255,.14); padding-top:28px; }
+.mini-stats div { display:flex; align-items:center; gap:9px; }
+.mini-stats strong { color:var(--yellow); font-size:30px; }
+.mini-stats span { color:#aebdd0; font-size:10px; line-height:1.35; text-transform:uppercase; letter-spacing:.08em; }
+.packages { background:var(--soft); }
+.package-card { min-height:330px; display:grid; grid-template-columns:190px 1fr auto; gap:46px; align-items:center; padding:50px; background:white; border-radius:20px; box-shadow:0 15px 50px rgba(15,49,89,.08); position:relative; overflow:hidden; }
+.package-card::before { content:""; position:absolute; width:220px; height:220px; right:-100px; top:-100px; border:45px solid rgba(19,123,255,.05); border-radius:50%; }
+.package-burst { width:180px; height:180px; border-radius:50%; background:var(--yellow); color:var(--navy); display:flex; flex-direction:column; align-items:center; justify-content:center; transform:rotate(-6deg); box-shadow:14px 14px 0 #e8f3ff; }
+.package-burst span { font-size:56px; line-height:.8; font-weight:950; letter-spacing:-.06em; }
+.package-burst sup { font-size:16px; }
+.package-burst small { margin-top:10px; font-size:9px; font-weight:900; letter-spacing:.2em; }
+.package-burst b { font-size:28px; line-height:1; }
+.package-copy h2 { margin:8px 0 12px; color:var(--navy); font-size:42px; letter-spacing:-.04em; }
+.package-copy p { margin:0; max-width:600px; color:var(--muted); line-height:1.7; font-size:15px; }
+.package-notes { display:flex; gap:18px; margin-top:20px; flex-wrap:wrap; color:var(--navy); font-size:11px; font-weight:750; }
+.centered { text-align:center; max-width:720px; margin:0 auto 48px; }
+.centered > p { margin:18px auto 0; }
+.benefit-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:26px; }
+.benefit-card { padding:0 20px 24px; border-left:1px solid #dce6f0; }
+.benefit-card > span { color:var(--blue); font-size:12px; font-weight:850; }
+.benefit-card h3 { margin-top:42px; }
+.areas { padding:90px 0; background:linear-gradient(120deg,var(--navy),#0b3470); }
+.areas-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+.area-list { display:flex; flex-direction:column; }
+.area-list span { padding:18px 0; color:white; font-size:26px; font-weight:750; border-bottom:1px solid rgba(255,255,255,.15); }
+.area-list span::before { content:"â—"; color:var(--yellow); font-size:8px; margin-right:14px; vertical-align:middle; }
+.final-cta { padding:120px 0; text-align:center; background:white; position:relative; overflow:hidden; }
+.final-cta::before,.final-cta::after { content:""; position:absolute; width:240px; height:240px; border-radius:50%; border:50px solid #eef6ff; }
+.final-cta::before { left:-100px; top:30px; }.final-cta::after { right:-100px; bottom:-50px; }
+.final-inner { position:relative; z-index:1; }
+.final-cta p { color:var(--muted); }
+.centered-actions { justify-content:center; }
+.light-button { background:#fff !important; }
+footer { padding:44px 0 28px; background:#04142d; color:white; }
+.footer-top { display:grid; grid-template-columns:1fr 1.3fr 1fr; align-items:center; gap:30px; }
+.footer-brand .brand-mark,.footer-brand .brand-name { color:white; }
+.footer-top p { color:#94a8c1; font-size:12px; line-height:1.6; }
+.footer-top > a:last-child { justify-self:end; color:var(--yellow); font-size:18px; font-weight:850; }
+.footer-trust { margin-top:36px; padding-top:22px; border-top:1px solid rgba(255,255,255,.1); display:flex; justify-content:center; gap:20px; color:#7388a3; text-transform:uppercase; letter-spacing:.13em; font-size:9px; }
+.mobile-book { display:none; }
+
+@media (max-width: 900px) {
+  .nav-links { display:none; }
+  .hero { padding-top:54px; }
+  .hero-grid,.split-heading,.feature-grid,.areas-grid { grid-template-columns:1fr; }
+  .hero-grid { gap:48px; }
+  .hero-copy { text-align:center; }
+  .eyebrow,.hero-actions,.trust-row { justify-content:center; }
+  .hero-lede { margin-inline:auto; }
+  .hero-visual { width:calc(100% - 16px); margin-inline:auto; }
+  .availability-card { left:20px; }
+  .service-grid,.benefit-grid { grid-template-columns:repeat(2,1fr); }
+  .split-heading { gap:20px; }
+  .package-card { grid-template-columns:160px 1fr; }
+  .package-card .button { grid-column:2; justify-self:start; }
+  .proof-grid div { flex-direction:column; gap:3px; }
+}
+
+@media (max-width: 600px) {
+  .container { width:min(100% - 28px, 1160px); }
+  .nav { height:68px; }
+  .nav-cta { font-size:0; width:44px; height:44px; padding:0; }
+  .nav-cta::after { content:"Call"; font-size:12px; }
+  .hero { padding:46px 0 52px; }
+  h1 { font-size:52px; }
+  .hero-lede { font-size:16px; }
+  .hero-actions .button { width:100%; }
+  .trust-row { gap:10px 16px; }
+  .hero-visual img { min-height:380px; object-position:68% center; }
+  .hero-visual::before { inset:12px -8px -12px 14px; }
+  .availability-card { left:12px; right:12px; bottom:16px; }
+  .proof-grid { grid-template-columns:1fr; padding:8px 0; }
+  .proof-grid div { padding:14px 2px; flex-direction:row; border-right:0; border-bottom:1px solid rgba(255,255,255,.1); }
+  .section { padding:78px 0; }
+  .section-heading h2,.feature-copy h2,.areas h2,.final-cta h2 { font-size:39px; }
+  .service-grid,.benefit-grid { grid-template-columns:1fr; }
+  .service-card { min-height:270px; }
+  .feature { padding-top:0; }
+  .feature-grid { width:100%; border-radius:0; }
+  .feature-image { min-height:390px; }
+  .feature-copy { padding:55px 26px; }
+  .mini-stats { gap:8px; }
+  .mini-stats div { align-items:start; flex-direction:column; }
+  .package-card { width:calc(100% - 28px); grid-template-columns:1fr; padding:34px 24px; text-align:center; }
+  .package-burst { margin-inline:auto; }
+  .package-card .button { grid-column:1; justify-self:stretch; }
+  .package-notes { justify-content:center; }
+  .benefit-card { padding-left:24px; }
+  .benefit-card h3 { margin-top:22px; }
+  .areas { padding:72px 0; }
+  .areas-grid { gap:36px; }
+  .final-cta { padding:90px 0 120px; }
+  .footer-top { grid-template-columns:1fr; text-align:center; }
+  .footer-brand { justify-content:center; }
+  .footer-top > a:last-child { justify-self:center; }
+  .footer-trust { gap:10px; flex-wrap:wrap; padding-bottom:54px; }
+  .mobile-book { display:flex; position:fixed; z-index:30; left:14px; right:14px; bottom:12px; min-height:54px; align-items:center; justify-content:center; gap:14px; border-radius:10px; background:var(--blue); color:white; font-size:14px; font-weight:850; box-shadow:0 10px 28px rgba(6,25,54,.28); }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+
+  </style>
+</head>
+<body>
+<main><header class="nav-wrap"><nav class="nav container" aria-label="Main navigation"><a class="brand" href="#top" aria-label="MIK Cleaning Services home"><span class="brand-mark">MIK</span><span class="brand-name">Cleaning<br/>Services</span></a><div class="nav-links"><a href="#services">Services</a><a href="#packages">Packages</a><a href="#areas">Areas</a></div><a class="nav-cta" href="tel:052051609">Call 052051609</a></nav></header><section class="hero" id="top"><div class="hero-glow"></div><div class="container hero-grid"><div class="hero-copy"><div class="eyebrow"><span></span> Trusted cleaning across the UAE</div><h1>Clean Spaces.<br/><em>Better Places.</em></h1><p class="hero-lede">Professional cleaning that brings calm back to your home and confidence to your workplace.</p><div class="hero-actions"><a class="button primary" href="https://wa.me/052051609" target="_blank" rel="noreferrer">Book on WhatsApp <span>↗</span></a><a class="button secondary" href="tel:052051609">Call us now</a></div><div class="trust-row" aria-label="Service guarantees"><span><b>✓</b> Trained team</span><span><b>✓</b> Reliable service</span><span><b>✓</b> Flexible plans</span></div></div><div class="hero-visual"><img src="og.png" alt="MIK Cleaning Services professional team with their service van"/><div class="availability-card"><span class="status-dot"></span><div><b>Now booking</b><small>Dubai • Sharjah • Ajman</small></div></div></div></div></section><section class="proof-strip"><div class="container proof-grid"><div><b>Professional</b><span>trained cleaning team</span></div><div><b>Personal</b><span>plans made for your space</span></div><div><b>Dependable</b><span>quality you can count on</span></div></div></section><section class="section services" id="services"><div class="container"><div class="section-heading split-heading"><div><span class="kicker">What we clean</span><h2>One trusted team.<br/>Every kind of space.</h2></div><p>From weekly home care to a professional office refresh, we make it easy to keep your space at its best.</p></div><div class="service-grid"><article class="service-card"><div class="service-top"><span class="service-icon">⌂</span><small>01</small></div><h3>Home Cleaning</h3><p>A fresh, comfortable home without giving up your day.</p><a href="https://wa.me/052051609" target="_blank" rel="noreferrer" aria-label="Book Home Cleaning">Book this service <span>→</span></a></article><article class="service-card"><div class="service-top"><span class="service-icon">▦</span><small>02</small></div><h3>Office Cleaning</h3><p>A polished workplace that feels ready for business.</p><a href="https://wa.me/052051609" target="_blank" rel="noreferrer" aria-label="Book Office Cleaning">Book this service <span>→</span></a></article><article class="service-card"><div class="service-top"><span class="service-icon">◇</span><small>03</small></div><h3>Apartment &amp; Villa</h3><p>Careful cleaning tailored to every room and surface.</p><a href="https://wa.me/052051609" target="_blank" rel="noreferrer" aria-label="Book Apartment &amp; Villa">Book this service <span>→</span></a></article><article class="service-card"><div class="service-top"><span class="service-icon">↻</span><small>04</small></div><h3>Weekly &amp; Monthly</h3><p>Dependable recurring plans built around your routine.</p><a href="https://wa.me/052051609" target="_blank" rel="noreferrer" aria-label="Book Weekly &amp; Monthly">Book this service <span>→</span></a></article></div></div></section><section class="feature section"><div class="container feature-grid"><div class="feature-image"><img src="og.png" alt="MIK professional cleaning team outside a UAE villa"/><span class="image-label">Your space, cared for.</span></div><div class="feature-copy"><span class="kicker light">Meet your cleaning team</span><h2>Good cleaning is more than a spotless finish.</h2><p>It is showing up on time, learning what matters to you, and delivering the same thoughtful standard every visit.</p><div class="mini-stats"><div><strong>3</strong><span>Emirates<br/>served</span></div><div><strong>4</strong><span>Flexible<br/>services</span></div><div><strong>1</strong><span>Team you<br/>can trust</span></div></div></div></div></section><section class="section packages" id="packages"><div class="container package-card"><div class="package-burst"><span>10<sup>th</sup></span><small>SESSION</small><b>FREE</b></div><div class="package-copy"><span class="kicker">Monthly package offer</span><h2>Consistency pays off.</h2><p>Choose a monthly cleaning package and enjoy every 10th session free. A cleaner space, a smoother routine, and extra value built in.</p><div class="package-notes"><span>✓ Same cleaner</span><span>✓ Priority scheduling</span><span>✓ Custom plan</span></div></div><a class="button dark" href="https://wa.me/052051609" target="_blank" rel="noreferrer">Ask about packages <span>↗</span></a></div></section><section class="section benefits"><div class="container"><div class="section-heading centered"><span class="kicker">The MIK difference</span><h2>Cleaning that works around you.</h2><p>Simple booking, thoughtful service, and fewer things to worry about.</p></div><div class="benefit-grid"><article class="benefit-card"><span>01</span><h3>Same cleaner every time</h3><p>A familiar professional who knows your home and preferences.</p></article><article class="benefit-card"><span>02</span><h3>Flexible scheduling</h3><p>Choose the day and time that fits your week.</p></article><article class="benefit-card"><span>03</span><h3>Your plan, your price</h3><p>A practical cleaning plan shaped around your space and priorities.</p></article><article class="benefit-card"><span>04</span><h3>Consistent quality</h3><p>Clear standards and careful work, visit after visit.</p></article></div></div></section><section class="areas" id="areas"><div class="container areas-grid"><div><span class="kicker light">Where we work</span><h2>Local service across three Emirates.</h2></div><div class="area-list"><span>Dubai</span><span>Sharjah</span><span>Ajman</span></div></div></section><section class="final-cta"><div class="container final-inner"><span class="kicker">Ready when you are</span><h2>Let&#x27;s make your space<br/>feel better.</h2><p>Tell us what you need. We&#x27;ll help you choose the right service and schedule.</p><div class="hero-actions centered-actions"><a class="button primary" href="https://wa.me/052051609" target="_blank" rel="noreferrer">WhatsApp 052051609 <span>↗</span></a><a class="button secondary light-button" href="tel:052051609">Call 052051609</a></div></div></section><footer><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">MIK</span><span class="brand-name">Cleaning<br/>Services</span></a><p>Professional cleaning for homes and businesses across Dubai, Sharjah and Ajman.</p><a href="tel:052051609">052051609</a></div><div class="container footer-trust"><span>Trained professionals</span><i>•</i><span>Flexible scheduling</span><i>•</i><span>Consistent care</span></div></footer><a class="mobile-book" href="https://wa.me/052051609" target="_blank" rel="noreferrer">Book on WhatsApp <span>↗</span></a></main>
+</body>
+</html>
